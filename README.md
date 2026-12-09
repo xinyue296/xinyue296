@@ -7,7 +7,8 @@ I'm a CS and Statistics student at the University of Toronto (graduating May 202
   Event-driven backend services on AWS for digital-asset custody. I scaled a CSV export pipeline with keyset pagination and resumable parallel partitions, built an append-only audit log service in Go on NATS JetStream, replaced manual invoicing with a Step Functions pipeline, and debugged data-consistency issues down to root cause.
 
 #### 🔭 Currently working on
-- **ChartProof**, my capstone, an independent accuracy auditor for AI medical scribes. I designed our S3 data lake and PostgreSQL warehouse, and I own the database, the loader that quarantines bad batches, and our GitHub Actions CI. I also reworked the team's Terraform to run the pipelines on ECS Fargate.
+- **ChartProof**, my capstone, an independent accuracy auditor for AI medical scribes. An LLM judge checks each AI-written clinical note against the visit transcript, and we score it on a benchmark of notes with injected errors. I designed our S3 data lake and PostgreSQL warehouse, and I own the database, the loader that quarantines bad batches, access control, and our GitHub Actions CI. I also reworked the team's Terraform to run the pipelines on ECS Fargate.
+- **ChartProof, fully local**, a follow-up that runs the whole judge on one machine with an open-weight model and local Whisper transcription, so no patient audio or text has to leave the device. Next I plan to distill a smaller judge with LoRA.
 - **AI Marketing Agent**, a multi-tenant agentic platform for marketing teams. I led experiments comparing a LangGraph supervisor with a single-loop agent, which did better on outcome checks with fewer tokens, proposed replacing it, and defined a memory eval for learning from reviewer edits.
 
 #### 🌱 Currently learning
@@ -30,12 +31,9 @@ ML systems and performance, on-device and hardware-aware ML, and voice and music
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
-#### 🧩 Things I've built
-| Project | What it is | Stack |
-|---|---|---|
-| [cindytaoxy.com](https://cindytaoxy.com) | My personal site, with projects, writing, and my CV. | Next.js, MDX, Tailwind, AWS Amplify |
-| [UHelper](https://github.com/christianjokhaji/UHelper) | Discord bot built as a UofT team course project. I built the recipe suggestion feature and deployed the bot on AWS EC2. | Java, AWS EC2, PM2 |
-| [Dr. Mario](https://www.cindytaoxy.com/projects/DrMario) | Playable falling-block puzzle game written entirely in MIPS assembly, with a bitmap display and frame-based game loop. *(course project, code private, write-up on my site)* | MIPS assembly |
+#### 🧩 Earlier projects
+- **[WasedaTime](https://wasedatime.com)**, an open-source campus web app used by Waseda University students. As a web developer and PM, I co-designed redesigns in Figma and shipped UI refinements in React and TypeScript.
+- **[Dr. Mario in MIPS assembly](https://www.cindytaoxy.com/projects/DrMario)**, a playable falling-block puzzle game in about 3,000 lines of assembly, driving a memory-mapped bitmap display and keyboard from a frame-based game loop with every register and stack frame managed by hand. *(course project, code private, write-up on my site)*
 
 #### 📫 Find me
 [cindytaoxy.com](https://cindytaoxy.com) · [LinkedIn](https://www.linkedin.com/in/cindytao-xy) · cindytao[dot]xy[at]outlook[dot]com
