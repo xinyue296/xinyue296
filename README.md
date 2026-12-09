@@ -34,6 +34,7 @@ ML systems and performance, on-device and hardware-aware ML, and voice and music
 #### 🧩 Earlier projects
 - **[WasedaTime](https://wasedatime.com)**, an open-source campus web app used by Waseda University students. As a web developer and PM, I co-designed redesigns in Figma and shipped UI refinements in React and TypeScript.
 - **[Dr. Mario in MIPS assembly](https://www.cindytaoxy.com/projects/DrMario)**, a playable falling-block puzzle game in about 3,000 lines of assembly, driving a memory-mapped bitmap display and keyboard from a frame-based game loop with every register and stack frame managed by hand. *(course project, code private, write-up on my site)*
+- **[UHelper](https://github.com/christianjokhaji/UHelper)**, a Discord bot in Java built as a UofT team course project. I built the recipe suggestion feature on the EDAMAM API, deployed the bot on AWS EC2 with PM2, and automated its releases through GitHub webhooks.
 
 #### 📫 Find me
 [cindytaoxy.com](https://cindytaoxy.com) · [LinkedIn](https://www.linkedin.com/in/cindytao-xy) · cindytao[dot]xy[at]outlook[dot]com
