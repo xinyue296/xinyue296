@@ -7,16 +7,19 @@ I'm a CS and Statistics student at the University of Toronto (graduating May 202
   Event-driven backend services on AWS for digital-asset custody. I scaled a CSV export pipeline with keyset pagination and resumable parallel partitions, built an append-only audit log service in Go on NATS JetStream, replaced manual invoicing with a Step Functions pipeline, and debugged data-consistency issues down to root cause.
 
 #### 🔭 Currently working on
-- **ChartProof**, my capstone, an independent accuracy auditor for AI medical scribes. I designed our S3 data lake and PostgreSQL warehouse, and I own the database, the loader that quarantines bad batches, and our GitHub Actions CI. I also reworked the team's Terraform to run the pipelines on ECS Fargate.
+- **ChartProof**, an independent accuracy auditor for AI medical scribes. An LLM judge checks each AI-written clinical note against the visit transcript, scored on a benchmark of notes with injected errors. *(code private)*
+  - **Team project:** I built the data platform (S3 data lake, PostgreSQL warehouse, and a loader that quarantines bad batches), access control, and GitHub Actions CI, and reworked our Terraform to run the pipelines on ECS Fargate.
+  - **Running it locally:** I'm testing whether a free open-weight model on a laptop can replace the cloud judge, so clinics never send patient data to a third party. My demo runs Qwen3.5-9B through Ollama with local Whisper on a 16 GB laptop and checks a note in about 10 to 30 seconds. It reliably catches wrong doses but still misses many speaker swaps, so next I'm measuring it on held-out visits and then distilling the cloud judge into it with LoRA.
 - **AI Marketing Agent**, a multi-tenant agentic platform for marketing teams. I led experiments comparing a LangGraph supervisor with a single-loop agent, which did better on outcome checks with fewer tokens, proposed replacing it, and defined a memory eval for learning from reviewer edits.
 
 #### 🌱 Currently learning
-ML systems and performance, on-device and hardware-aware ML, and voice and music AI. I'm most excited by AI products that help people in daily life.
+ML systems and performance, local LLMs and model distillation, on-device and hardware-aware ML, and voice and music AI. I'm most excited by AI products that help people in daily life.
 
 #### 🛠️ Tech I work with
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
@@ -30,12 +33,10 @@ ML systems and performance, on-device and hardware-aware ML, and voice and music
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
-#### 🧩 Things I've built
-| Project | What it is | Stack |
-|---|---|---|
-| [cindytaoxy.com](https://cindytaoxy.com) | My personal site, with projects, writing, and my CV. | Next.js, MDX, Tailwind, AWS Amplify |
-| [UHelper](https://github.com/christianjokhaji/UHelper) | Discord bot built as a UofT team course project. I built the recipe suggestion feature and deployed the bot on AWS EC2. | Java, AWS EC2, PM2 |
-| [Dr. Mario](https://www.cindytaoxy.com/projects/DrMario) | Playable falling-block puzzle game written entirely in MIPS assembly, with a bitmap display and frame-based game loop. *(course project, code private, write-up on my site)* | MIPS assembly |
+#### 🧩 Earlier projects
+- **[WasedaTime](https://wasedatime.com)**, an open-source campus web app used by Waseda University students. As a web developer and PM, I co-designed redesigns in Figma and shipped UI refinements in React and TypeScript.
+- **[Dr. Mario in MIPS assembly](https://www.cindytaoxy.com/projects/DrMario)**, a playable falling-block puzzle game in about 3,000 lines of assembly, driving a memory-mapped bitmap display and keyboard from a frame-based game loop with every register and stack frame managed by hand. *(course project, code private, write-up on my site)*
+- **[UHelper](https://github.com/christianjokhaji/UHelper)**, a Discord bot in Java built as a UofT team course project. I built the recipe suggestion feature on the EDAMAM API, deployed the bot on AWS EC2 with PM2, and automated its releases through GitHub webhooks.
 
 #### 📫 Find me
 [cindytaoxy.com](https://cindytaoxy.com) · [LinkedIn](https://www.linkedin.com/in/cindytao-xy) · cindytao[dot]xy[at]outlook[dot]com
