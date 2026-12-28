@@ -8,9 +8,12 @@ CS and Statistics at the University of Toronto, graduating May 2027. I build bac
 
 #### Current projects
 
-**ChartProof** checks AI-written clinical notes against the visit transcript. After the team phase, I led it alone and turned a cloud prototype into a local app that runs my own fine-tuned 9B model. Fine-tuning raised the planted errors it catches from 26 to 39 of 51, and cut false alarms on 17 correct notes from 48 to 2. *(research prototype, tested on made-up visits, code private)*
-
-**AI Marketing Agent** is a multi-tenant agent platform for marketing teams. I set the direction for privacy-first learning, where customers can see, audit, and undo what the agent learns. I also designed evals with pass rules fixed before each run. In tests, saved lessons raised rule-following from 4 to 30 of 48 drafts. *(code private)*
+| | ChartProof | AI Marketing Agent |
+|---|---|---|
+| **What** | Checks AI-written clinical notes against the visit transcript | Multi-tenant agent platform for marketing teams |
+| **My part** | Led it alone after the team phase, from a cloud prototype to a local app with my own fine-tuned 9B model | Set the privacy-first learning direction: customers can see, audit, and undo what the agent learns. Designed the evals |
+| **Result** | Catches 39 of 51 planted errors, up from 26. False alarms on 17 correct notes fell from 48 to 2 | Saved lessons raised rule-following from 4 to 30 of 48 drafts |
+| **Status** | Research prototype, tested on made-up visits, code private | In progress, code private |
 
 #### Tools
 
